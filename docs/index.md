@@ -8,6 +8,8 @@ Prism is a framework for building loosely coupled, maintainable, and testable XA
 
 Prism 9 represents a major leap forward for app developers with a lot of focus having been spent on unifying the API across all platforms. This will unlock many possibilities for developers to move code forward from legacy applications or transition from one app development platform to another maximizing code reuse and eliminating development costs.
 
+See [Choose a platform](platforms/choose-a-platform.mdx) for setup, navigation, and package choices, including the pending native WinUI integration.
+
 ## Licensing
 
 Note that the Prism License has changed for Prism 9. In order to help ensure that Prism continues to be a sustainable project Prism 9 and future versions of Prism will ship under a dual Community / Commercial License.
