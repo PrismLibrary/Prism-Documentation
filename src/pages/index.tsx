@@ -376,17 +376,22 @@ function HomepageHeader() {
               <Translate
                 id="homepage.hero.description"
                 description="The homepage hero description">
-                Leverage the power of the Prism Library to build robust and maintainable WPF, .NET MAUI, Uno Platform, and Avalonia applications with ease.
+                Build XAML applications for WPF, .NET MAUI, Uno Platform, and Avalonia with Prism. Try native WinUI in Prism 10.0 Preview.
               </Translate>
             </p>
             <div className={styles.heroButtons}>
               <Link
                 className="button button--primary button--lg"
-                to="/docs/current">
+                to="/docs/9.0">
                 <Translate
                   id="homepage.hero.getStarted"
                   description="The homepage get started button text">
-                  Get started
+                  Get started with 9.0
+                </Translate>
+              </Link>
+              <Link className="button button--secondary button--lg" to="/docs/current">
+                <Translate id="homepage.hero.preview" description="Link to the Prism 10 preview docs">
+                  Prism 10.0 Preview
                 </Translate>
               </Link>
             </div>
@@ -434,27 +439,24 @@ function HomepageHeader() {
 }
 
 function HomepageStats() {
-  const [downloadsText, setDownloadsText] = useState<string>('0'); // Fallback value
+  const [downloadsText, setDownloadsText] = useState<string | null>(null);
   const [isLoading, setIsLoading] = useState(true);
-  const [error, setError] = useState<string | null>(null);
 
   useEffect(() => {
-    // Fetch download count on client side
-    // Uses DEFAULT_OWNER from nuget-downloads.ts
+    let active = true;
     fetchTotalDownloads()
-      .then((totalDownloads) => {
-        console.log('Successfully fetched downloads:', totalDownloads);
-        const formatted = formatDownloadsInMillions(totalDownloads);
-        setDownloadsText(formatted);
-        setIsLoading(false);
-        setError(null);
+      .then((total) => {
+        if (active && Number.isFinite(total) && total > 0) {
+          setDownloadsText(formatDownloadsInMillions(total));
+        }
       })
-      .catch((error) => {
-        console.error('Failed to fetch download count:', error);
-        setError(error.message || 'Failed to fetch download count');
-        // Keep the fallback value on error
-        setIsLoading(false);
+      .catch(() => {
+        // Keep the NuGet link available when the live total cannot be fetched.
+      })
+      .finally(() => {
+        if (active) setIsLoading(false);
       });
+    return () => { active = false; };
   }, []);
 
   return (
@@ -462,8 +464,8 @@ function HomepageStats() {
       <div className="container">
         <div className={styles.statsContent}>
           <div className={styles.statsItem}>
-            <div className={styles.statsNumber}>
-              {isLoading ? '...' : downloadsText}
+            <div className={styles.statsNumber} aria-live="polite" aria-label={downloadsText ? undefined : isLoading ? 'Loading download count' : 'Download count unavailable'}>
+              {downloadsText ?? (isLoading ? '…' : '–')}
             </div>
             <div className={styles.statsLabel}>
               <Translate
@@ -485,11 +487,11 @@ function HomepageStats() {
               <Translate
                 id="homepage.stats.version"
                 description="Version stat label">
-                Latest Version
+                Latest stable version
               </Translate>
             </div>
             <div className={styles.statsDescription}>
-              Unified API across all platforms
+              <Link to="/docs/current">Explore the 10.0 Preview</Link>
             </div>
           </div>
           <div className={styles.statsItem}>
@@ -498,7 +500,7 @@ function HomepageStats() {
               <Translate
                 id="homepage.stats.platforms"
                 description="Platforms stat label">
-                Supported Platforms
+                Stable platforms
               </Translate>
             </div>
             <div className={styles.statsDescription}>
