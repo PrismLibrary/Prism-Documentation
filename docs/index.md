@@ -8,6 +8,8 @@ Prism 10 is a framework for building loosely coupled, maintainable XAML applicat
 
 See [Choose a platform](platforms/choose-a-platform.mdx) for setup, navigation, and package choices.
 
+For API guidance, start with [Shared Prism APIs](./shared-apis.md) and [Container APIs and adapters](./dependency-injection/container-apis.md). See the [Prism Plugins catalog](./plugins/index.md) for Commercial Plus add-ons.
+
 ## Licensing
 
 Note that the Prism License has changed for Prism 9. In order to help ensure that Prism continues to be a sustainable project Prism 9 and future versions of Prism will ship under a dual Community / Commercial License.
