@@ -40,13 +40,13 @@ Use `Prism.DryIoc.Avalonia` in an Avalonia application. The shared desktop patte
 [Avalonia package and source](https://github.com/PrismLibrary/Prism#avalonia)
 
 </TabItem>
-<TabItem value="winui" label="WinUI (pending)">
+<TabItem value="winui" label="WinUI">
 
-Native WinUI 3 support is **pending** in [Prism PR #3455](https://github.com/PrismLibrary/Prism/pull/3455). The proposed packages are `Prism.WinUI` and `Prism.DryIoc.WinUI` for .NET 10 Windows App SDK apps. This is not an installation recommendation for stable builds.
+Use `Prism.DryIoc.WinUI` for a native WinUI 3 app that uses DryIoc. `Prism.WinUI` provides the platform integration for .NET 10 Windows App SDK apps.
 
-The proposed startup follows the desktop pattern: `CreateShell` supplies the XAML shell, `CreateWindow` can supply a native window, and `ConfigureWindow` customizes it. Prism initializes the shell's regions and modules before `OnInitialized`. Dialogs use the app window content's `XamlRoot`. There is no Uno hosted builder or `ILoadableShell` requirement.
+Startup follows the desktop pattern: `CreateShell` supplies the XAML shell, `CreateWindow` can supply a native window, and `ConfigureWindow` customizes it. Prism initializes the shell's regions and modules before `OnInitialized`. Dialogs use the app window content's `XamlRoot`. There is no Uno hosted builder or `ILoadableShell` requirement.
 
-[Pinned WinUI source guide](https://github.com/PrismLibrary/Prism/blob/c241491e41990c127061f80fe88800b341ee11ed/src/WinUI/README.md)
+[WinUI source and examples](https://github.com/PrismLibrary/Prism/blob/c241491e41990c127061f80fe88800b341ee11ed/src/WinUI/README.md)
 
 </TabItem>
 </Tabs>

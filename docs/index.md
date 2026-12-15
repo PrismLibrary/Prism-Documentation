@@ -4,11 +4,9 @@ sidebar_position: 1
 
 # Introduction to Prism
 
-Prism is a framework for building loosely coupled, maintainable, and testable XAML applications in WPF, .NET MAUI, Uno Platform and Avalonia. Separate releases are available for each platform and those will be developed on independent timelines. Prism provides an implementation of a collection of design patterns that are helpful in writing well-structured and maintainable XAML applications, including MVVM, dependency injection, commands, EventAggregator, and others. Prism's core functionality is a shared code base in a Cross Compiled .NET Standard and .NET 4.5/4.8 Library. Those things that need to be platform specific are implemented in the respective libraries for the target platform. Prism also provides great integration of these patterns with the target platform. For example, Prism for .NET MAUI allows you to use an abstraction for navigation that is unit testable, but that layers on top of the platform concepts and APIs for navigation so that you can fully leverage what the platform itself has to offer, but done in the MVVM way.
+Prism 10 is a framework for building loosely coupled, maintainable XAML applications in WPF, Uno Platform, native WinUI 3, Avalonia, and .NET MAUI. The shared core provides MVVM, dependency injection, commands, event aggregation, and other patterns. Platform integrations connect those patterns to each framework's application startup, views, and navigation.
 
-Prism 9 represents a major leap forward for app developers with a lot of focus having been spent on unifying the API across all platforms. This will unlock many possibilities for developers to move code forward from legacy applications or transition from one app development platform to another maximizing code reuse and eliminating development costs.
-
-See [Choose a platform](platforms/choose-a-platform.mdx) for setup, navigation, and package choices, including the pending native WinUI integration.
+See [Choose a platform](platforms/choose-a-platform.mdx) for setup, navigation, and package choices.
 
 ## Licensing
 

@@ -6,9 +6,13 @@ sidebar_position: 1
 
 There are a variety of reasons you may want to create a Dialog in your application. This could be to display a message to your user, or present them with a form to enter some information, etc. Within the Prism.Core we have defined a central abstraction layer for presenting Dialogs across all Prism supported platforms. Dialogs within Prism use the native mechanisms for presenting your custom Views. This enables you to create Dialogs that have the same look and feel as the rest of your application while continuing to use the MVVM pattern.
 
-## Changes
+## Shared APIs and platform presentation
 
-Prism 9.0 introduces some changes to the `IDialogService` with a goal of helping meet you with the callback code that meets your needs. At the heart of the changes is the introduction of the DialogCallback. The DialogCallback is designed to provide you more flexibility in responding to the `IDialogResult`. This allows you to provide an asynchronous or synchronous delegate. Finally rather than being explicitly prescriptive about what you might need to provide as an argument for your callback, it aims to better meet you.
+Use `IDialogService`, `IDialogAware`, `DialogParameters`, and `DialogCallback` for dialog behavior. Keep the dialog view platform-specific and register it under the name used by the caller. WPF and Uno have an `IDialogWindow` customization path documented below. Native WinUI dialogs use the app window content's `XamlRoot`; do not copy the WPF dialog-window setup into a WinUI application.
+
+## Handle dialog results
+
+Use `DialogCallback` to handle close results and errors with synchronous or asynchronous delegates.
 
 ### On Close
 
