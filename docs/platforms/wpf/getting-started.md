@@ -10,16 +10,9 @@ Getting started with Prism is pretty easy. Follow the steps below and you will b
 
 ## Install the Nuget Packages
 
-Create a brand new WPF application in Visual Studio. Next up is to install the appropriate nuget packages. At this point, a choice needs to be made, and that is which container to use for managing dependencies. For the purposes of this documentation, Unity will be the container of choice. See the list below of what is available.
+Create a WPF application and install the Prism 10 `Prism.DryIoc` package from your release feed. It brings in the shared Prism packages and the container dependencies used in the example below.
 
-| Package | Container | Version |
-|---------|-----------|---------|
-| Prism.Unity   | [Unity](https://github.com/unitycontainer/unity) | 5.11.1 |
-| Prism.DryIoc  | [DryIoc](https://github.com/dadhi/DryIoc)        | 4.0.7  |
-
-> Note: There is no need to explicitly install any other dependencies. Installing one of the above packages will also take care of installing the packages for the container as well as the shared Prism packages.
-
-![Install Nuget](./images/nuget-install.png)
+Existing Unity applications can use `Prism.Unity`, but the example below uses DryIoc. See [Choose a platform](../choose-a-platform.mdx) for other frameworks.
 
 ## Override the Existing Application Object
 
@@ -50,7 +43,7 @@ using System.Data;
 using System.Linq;
 using System.Threading.Tasks;
 using System.Windows;
-using Prism.Unity;
+using Prism.DryIoc;
 
 namespace WpfApp1
 {
