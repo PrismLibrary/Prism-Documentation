@@ -51,13 +51,13 @@ const config: Config = {
           showLastUpdateTime: true,
           showLastUpdateAuthor: true,
           exclude: ['tutorial-basics/**', 'tutorial-extras/**'],
-          // Current tracks the release documented here; keep the 9.0 archive selectable.
-          lastVersion: 'current',
+          // Keep the latest stable docs as the default until Prism 10 ships.
+          lastVersion: '9.0',
           versions: {
             current: {
-              label: '10.0',
+              label: '10.0 Preview',
               path: 'current',
-              banner: 'none',
+              banner: 'unreleased',
             },
             '9.0': {
               label: '9.0',
@@ -149,19 +149,23 @@ const config: Config = {
           items: [
             {
               label: 'Getting Started',
+              to: '/docs/9.0',
+            },
+            {
+              label: 'Prism 10.0 Preview',
               to: '/docs/current',
             },
             {
               label: 'Navigation',
-              to: '/docs/current/navigation',
+              to: '/docs/9.0/navigation',
             },
             {
               label: 'Commands',
-              to: '/docs/current/commands/commanding',
+              to: '/docs/9.0/commands/commanding',
             },
             {
               label: 'Dependency Injection',
-              to: '/docs/current/dependency-injection',
+              to: '/docs/9.0/dependency-injection',
             },
           ],
         },
@@ -170,15 +174,15 @@ const config: Config = {
           items: [
             {
               label: '.NET MAUI',
-              to: '/docs/current/platforms/maui',
+              to: '/docs/9.0/platforms/maui',
             },
             {
               label: 'WPF',
-              to: '/docs/current/platforms/wpf/getting-started',
+              to: '/docs/9.0/platforms/wpf/getting-started',
             },
             {
               label: 'Uno Platform',
-              to: '/docs/current/platforms/uno',
+              to: '/docs/9.0/platforms/uno',
             },
           ],
         },

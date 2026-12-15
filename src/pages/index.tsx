@@ -376,17 +376,22 @@ function HomepageHeader() {
               <Translate
                 id="homepage.hero.description"
                 description="The homepage hero description">
-                Build XAML applications for WPF, .NET MAUI, Uno Platform, Avalonia, and WinUI with Prism.
+                Build XAML applications for WPF, .NET MAUI, Uno Platform, and Avalonia with Prism. Try native WinUI in Prism 10.0 Preview.
               </Translate>
             </p>
             <div className={styles.heroButtons}>
               <Link
                 className="button button--primary button--lg"
-                to="/docs/current">
+                to="/docs/9.0">
                 <Translate
                   id="homepage.hero.getStarted"
                   description="The homepage get started button text">
-                  Get started
+                  Get started with 9.0
+                </Translate>
+              </Link>
+              <Link className="button button--secondary button--lg" to="/docs/current">
+                <Translate id="homepage.hero.preview" description="Link to the Prism 10 preview docs">
+                  Prism 10.0 Preview
                 </Translate>
               </Link>
             </div>
@@ -477,29 +482,29 @@ function HomepageStats() {
             </div>
           </div>
           <div className={styles.statsItem}>
-            <div className={styles.statsNumber}>10.0</div>
+            <div className={styles.statsNumber}>9.0</div>
             <div className={styles.statsLabel}>
               <Translate
                 id="homepage.stats.version"
                 description="Version stat label">
-                Latest Version
+                Latest stable version
               </Translate>
             </div>
             <div className={styles.statsDescription}>
-              Shared APIs across all five frameworks
+              <Link to="/docs/current">Explore the 10.0 Preview</Link>
             </div>
           </div>
           <div className={styles.statsItem}>
-            <div className={styles.statsNumber}>5</div>
+            <div className={styles.statsNumber}>4</div>
             <div className={styles.statsLabel}>
               <Translate
                 id="homepage.stats.platforms"
                 description="Platforms stat label">
-                Supported Platforms
+                Stable platforms
               </Translate>
             </div>
             <div className={styles.statsDescription}>
-              WPF, .NET MAUI, Uno Platform, Avalonia, WinUI
+              WPF, .NET MAUI, Uno Platform, Avalonia
             </div>
           </div>
         </div>

@@ -20,7 +20,7 @@ const FeatureList: FeatureItem[] = [
       <Translate
         id="homepage.features.crossPlatform.description"
         description="Cross-platform feature description">
-        Share application code across WPF, .NET MAUI, Uno Platform, Avalonia, and WinUI with Prism 10.
+        Share application code across WPF, .NET MAUI, Uno Platform, and Avalonia. Prism 10.0 Preview adds native WinUI.
         Keep platform-specific setup and UI behavior where they belong.
       </Translate>
     ),

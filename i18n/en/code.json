@@ -1,15 +1,15 @@
 {
   "homepage.hero.description": {
-    "message": "Build XAML applications for WPF, .NET MAUI, Uno Platform, Avalonia, and WinUI with Prism."
+    "message": "Build XAML applications for WPF, .NET MAUI, Uno Platform, and Avalonia with Prism. Try native WinUI in Prism 10.0 Preview."
   },
   "homepage.hero.getStarted": {
-    "message": "Get Started →"
+    "message": "Get started with 9.0"
   },
   "homepage.features.crossPlatform.title": {
     "message": "Cross-Platform, Unified API"
   },
   "homepage.features.crossPlatform.description": {
-    "message": "Share application code across WPF, .NET MAUI, Uno Platform, Avalonia, and WinUI with Prism 10. Keep platform-specific setup and UI behavior where they belong."
+    "message": "Share application code across WPF, .NET MAUI, Uno Platform, and Avalonia. Prism 10.0 Preview adds native WinUI. Keep platform-specific setup and UI behavior where they belong."
   },
   "homepage.features.mvvm.title": {
     "message": "MVVM Made Simple"
