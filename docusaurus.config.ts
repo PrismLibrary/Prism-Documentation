@@ -6,7 +6,7 @@ import type * as Preset from '@docusaurus/preset-classic';
 
 const config: Config = {
   title: 'Prism Library',
-  tagline: 'Build cohesive, testable XAML apps across every platform with Prism 9.',
+  tagline: 'Build cohesive, testable XAML apps across every platform with Prism 10.',
   favicon: 'img/logo-prism-symbol@2x.png',
 
   // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
@@ -54,7 +54,7 @@ const config: Config = {
           // Versioning configuration
           versions: {
             current: {
-              label: '9.1',
+              label: '10.0',
               path: 'current',
             },
             '9.0': {
