@@ -692,3 +692,13 @@ article img {
     padding: 0.625rem 0.75rem;
   }
 }
+
+/* Keep the local-search control beside the logo, not over it, on narrow screens. */
+@media (max-width: 996px) {
+  .navbar__logo,
+  .navbar__search,
+  .navbar__item--search,
+  .navbar__item--search .navbar__search-input {
+    min-width: 0;
+  }
+}
