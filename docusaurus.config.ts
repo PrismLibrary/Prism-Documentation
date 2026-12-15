@@ -14,6 +14,11 @@ const config: Config = {
     v4: true, // Improve compatibility with the upcoming Docusaurus v4
   },
 
+  // Keep the frozen documentation compatible with legacy Markdown syntax.
+  markdown: {
+    mdx1Compat: { comments: true, admonitions: true, headingIds: true },
+  },
+
   // Set the production url of your site here
   url: 'https://prismlibrary.com',
   // Set the /<baseUrl>/ pathname under which your site is served
