@@ -32,8 +32,8 @@ The Prism license that contains the terms and conditions can be found at [https:
 The Commercial Plus license offers a number of additional packages to help developers. At the time of writing the docs this would include:
 
 - Prism.Plugin.Popups (.NET MAUI)
-- Prism.Plugin.Essentials - A cross between several Shiny and .NET MAUI Essentials APIs abstracted and supported across all Prism Platforms allowing you to make use of these APIs with the same ViewModel regardless of which platform you are developing with.
-- Prism.Magician - A collection of Roslyn Analyzers, Source Generators, and IL Weaving to help you write less code and catch issues in your code quicker
+- [Prism Essentials](./plugins/essentials/index.md) provides shared abstractions for common device and app services. Capabilities vary by platform.
+- [Prism Magician](./magician/index.md) provides compile-time source generators, analyzers, and code fixes.
 - Support for additional containers
   - Microsoft.Extensions.DependencyInjection
   - Grace Ioc
