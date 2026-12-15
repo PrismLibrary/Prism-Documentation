@@ -376,7 +376,7 @@ function HomepageHeader() {
               <Translate
                 id="homepage.hero.description"
                 description="The homepage hero description">
-                Leverage the power of the Prism Library to build robust and maintainable WPF, .NET MAUI, Uno Platform, and Avalonia applications with ease.
+                Leverage the power of the Prism Library to build robust and maintainable WPF, .NET MAUI, Uno Platform, Avalonia, and WinUI applications with ease.
               </Translate>
             </p>
             <div className={styles.heroButtons}>
@@ -480,7 +480,7 @@ function HomepageStats() {
             </div>
           </div>
           <div className={styles.statsItem}>
-            <div className={styles.statsNumber}>9.0</div>
+            <div className={styles.statsNumber}>10.0</div>
             <div className={styles.statsLabel}>
               <Translate
                 id="homepage.stats.version"
@@ -489,11 +489,11 @@ function HomepageStats() {
               </Translate>
             </div>
             <div className={styles.statsDescription}>
-              Unified API across all platforms
+              Shared APIs across all five frameworks
             </div>
           </div>
           <div className={styles.statsItem}>
-            <div className={styles.statsNumber}>4</div>
+            <div className={styles.statsNumber}>5</div>
             <div className={styles.statsLabel}>
               <Translate
                 id="homepage.stats.platforms"
@@ -502,7 +502,7 @@ function HomepageStats() {
               </Translate>
             </div>
             <div className={styles.statsDescription}>
-              WPF, .NET MAUI, Uno Platform, Avalonia
+              WPF, .NET MAUI, Uno Platform, Avalonia, WinUI
             </div>
           </div>
         </div>
