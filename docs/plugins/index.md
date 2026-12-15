@@ -58,3 +58,59 @@ Install `Prism.Plugin.ObservableRegions` and call `registry.AddObservableRegions
 ## Uno Toolkit
 
 Use `Prism.Plugin.Toolkit.Uno.WinUI` in the Uno app. In the app's shell override, return `this.CreateLoadingShell(defaultRegionName, initialNavigationTarget)` with the region name and registered navigation target for your application. This is Uno-specific startup integration, not a shared Prism application requirement.
+
+
+## Package and project reference
+
+These are the Prism 10 source project names, not a guarantee that every project ships as a standalone package. Check your feed and the project's target assets. The Essentials analyzer is bundled with Essentials and is not a separate app install.
+
+### Essentials
+
+- `Prism.Plugin.Essentials.Analyzers`
+- `Prism.Plugin.Essentials.Maui`
+- `Prism.Plugin.Essentials.Uno.WinUI`
+- `Prism.Plugin.Essentials.Wpf`
+- `Prism.Plugin.Essentials`
+
+### Geolocation
+
+- `Prism.Plugin.Essentials.Geolocation`
+- `Prism.Plugin.Essentials.Geolocation.Maui`
+- `Prism.Plugin.Essentials.Geolocation.Wpf`
+- `Prism.Plugin.Essentials.Geolocation.Uno.WinUI`
+
+### Background Tasks
+
+- `Prism.Plugin.Essentials.BackgroundTasks.Maui`
+- `Prism.Plugin.Essentials.BackgroundTasks.Uno.WinUI`
+- `Prism.Plugin.Essentials.BackgroundTasks.Wpf`
+- `Prism.Plugin.Essentials.BackgroundTasks`
+
+### Logging
+
+- `Prism.Plugin.Logging.Abstractions`
+- `Prism.Plugin.Logging.Console`
+- `Prism.Plugin.Logging.Datadog`
+- `Prism.Plugin.Logging.Debug`
+- `Prism.Plugin.Logging.Essentials`
+- `Prism.Plugin.Logging.Firebase`
+- `Prism.Plugin.Logging.Gelf`
+- `Prism.Plugin.Logging.Kochava`
+- `Prism.Plugin.Logging.Microsoft.Interop`
+- `Prism.Plugin.Logging.Raygun`
+- `Prism.Plugin.Logging.Sentry`
+- `Prism.Plugin.Logging.Testing`
+- `Prism.Plugin.Logging.Xunit`
+
+### Popups
+
+- `Prism.Plugin.Popups.CommunityToolkit.Maui`
+- `Prism.Plugin.Popups.Maui`
+
+### Observable Regions
+
+- `Prism.Plugin.ObservableRegions`
+
+### Uno Toolkit
+
+- `Prism.Plugin.Toolkit.Uno.WinUI`
