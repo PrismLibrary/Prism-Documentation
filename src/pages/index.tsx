@@ -376,7 +376,7 @@ function HomepageHeader() {
               <Translate
                 id="homepage.hero.description"
                 description="The homepage hero description">
-                Leverage the power of the Prism Library to build robust and maintainable WPF, .NET MAUI, Uno Platform, Avalonia, and WinUI applications with ease.
+                Build XAML applications for WPF, .NET MAUI, Uno Platform, Avalonia, and WinUI with Prism.
               </Translate>
             </p>
             <div className={styles.heroButtons}>
@@ -434,27 +434,24 @@ function HomepageHeader() {
 }
 
 function HomepageStats() {
-  const [downloadsText, setDownloadsText] = useState<string>('0'); // Fallback value
+  const [downloadsText, setDownloadsText] = useState<string | null>(null);
   const [isLoading, setIsLoading] = useState(true);
-  const [error, setError] = useState<string | null>(null);
 
   useEffect(() => {
-    // Fetch download count on client side
-    // Uses DEFAULT_OWNER from nuget-downloads.ts
+    let active = true;
     fetchTotalDownloads()
-      .then((totalDownloads) => {
-        console.log('Successfully fetched downloads:', totalDownloads);
-        const formatted = formatDownloadsInMillions(totalDownloads);
-        setDownloadsText(formatted);
-        setIsLoading(false);
-        setError(null);
+      .then((total) => {
+        if (active && Number.isFinite(total) && total > 0) {
+          setDownloadsText(formatDownloadsInMillions(total));
+        }
       })
-      .catch((error) => {
-        console.error('Failed to fetch download count:', error);
-        setError(error.message || 'Failed to fetch download count');
-        // Keep the fallback value on error
-        setIsLoading(false);
+      .catch(() => {
+        // Keep the NuGet link available when the live total cannot be fetched.
+      })
+      .finally(() => {
+        if (active) setIsLoading(false);
       });
+    return () => { active = false; };
   }, []);
 
   return (
@@ -462,8 +459,8 @@ function HomepageStats() {
       <div className="container">
         <div className={styles.statsContent}>
           <div className={styles.statsItem}>
-            <div className={styles.statsNumber}>
-              {isLoading ? '...' : downloadsText}
+            <div className={styles.statsNumber} aria-live="polite" aria-label={downloadsText ? undefined : isLoading ? 'Loading download count' : 'Download count unavailable'}>
+              {downloadsText ?? (isLoading ? '…' : '–')}
             </div>
             <div className={styles.statsLabel}>
               <Translate

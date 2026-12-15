@@ -51,11 +51,13 @@ const config: Config = {
           showLastUpdateTime: true,
           showLastUpdateAuthor: true,
           exclude: ['tutorial-basics/**', 'tutorial-extras/**'],
-          // Versioning configuration
+          // Current tracks the release documented here; keep the 9.0 archive selectable.
+          lastVersion: 'current',
           versions: {
             current: {
               label: '10.0',
               path: 'current',
+              banner: 'none',
             },
             '9.0': {
               label: '9.0',

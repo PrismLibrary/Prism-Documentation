@@ -1,6 +1,6 @@
 {
   "homepage.hero.description": {
-    "message": "Build better XAML applications with proven patterns, cross-platform support, and a unified API that works across WPF, .NET MAUI, Uno Platform, and Avalonia."
+    "message": "Build XAML applications for WPF, .NET MAUI, Uno Platform, Avalonia, and WinUI with Prism."
   },
   "homepage.hero.getStarted": {
     "message": "Get Started →"
@@ -9,7 +9,7 @@
     "message": "Cross-Platform, Unified API"
   },
   "homepage.features.crossPlatform.description": {
-    "message": "Write once, deploy everywhere. Prism 9 provides a unified API across WPF, .NET MAUI, Uno Platform, and Avalonia. Maximize code reuse and minimize platform-specific code."
+    "message": "Share application code across WPF, .NET MAUI, Uno Platform, Avalonia, and WinUI with Prism 10. Keep platform-specific setup and UI behavior where they belong."
   },
   "homepage.features.mvvm.title": {
     "message": "MVVM Made Simple"

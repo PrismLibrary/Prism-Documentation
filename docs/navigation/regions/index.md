@@ -2,7 +2,7 @@
 sidebar_position: 1
 ---
 
-# Getting Started
+# Region navigation
 
 :::note
 WPF, Uno Platform, native WinUI, Avalonia, and .NET MAUI share Prism's region navigation abstractions. Share view-model navigation behavior and parameter contracts, then register each platform's views and use a region host that its adapter supports. A region changes content within an existing shell; it does not push a page on the MAUI navigation stack.
