@@ -4,9 +4,9 @@ sidebar_position: 1
 
 # Navigation
 
-Prism provides Uri based Navigation. Based on the platform you are developing for one or more Navigation methods may be possible. All Prism platforms support the concept of [Region based Navigation](regions/index.md).
+Choose a navigation model based on what changes in your UI, not just which framework hosts it.
 
-For those developing with .NET MAUI, you can choose to additionally incorporate Page based Navigation.
+- **[Region navigation](regions/index.md)** replaces or activates views inside named areas of an existing shell. WPF, Uno Platform, native WinUI, Avalonia, and .NET MAUI provide region navigation.
+- **Page navigation** is specific to .NET MAUI. It navigates between pages and follows the MAUI navigation stack. In an application that uses both models, use page navigation to reach a page and regions to change content within it.
 
-Whether you are developing using Page or Region based navigation, the API's for these have been updated in Prism 9.0 to provide a greater degree of code sharing. This includes a unified approach to using the INavigationParameters across both sets of API's.
-
+Both approaches use `INavigationParameters`, but region and page navigation use different services and target registration conventions. You can share route names and parameter contracts without assuming that one service or URI works unchanged on every host. See [Choose a platform](../platforms/choose-a-platform.mdx) for host-specific startup.

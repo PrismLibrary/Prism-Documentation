@@ -1,0 +1,54 @@
+---
+sidebar_position: 0
+---
+
+import Tabs from '@theme/Tabs';
+import TabItem from '@theme/TabItem';
+
+# Choose a platform
+
+Prism's MVVM, commands, event aggregation, and dependency injection patterns are shared. Keep view models and application services independent of XAML types where possible. Register the platform's views with the container at startup; share navigation keys and parameter contracts rather than referencing view types from view models.
+
+The package names below are DryIoc starting points, not interchangeable adapters. Check your selected package's supported targets and release channel.
+
+<Tabs groupId="prism-platform" className="prism-platform-tabs">
+<TabItem value="wpf" label="WPF">
+
+Use `Prism.DryIoc` in a WPF application. Derive the app from the WPF `PrismApplication`, register dependencies in `RegisterTypes`, and supply a WPF shell through `CreateShell`. Use regions to switch content within the shell.
+
+[WPF getting started](wpf/getting-started.md)
+
+</TabItem>
+<TabItem value="uno" label="Uno Platform">
+
+Use `Prism.DryIoc.Uno.WinUI` in an Uno app. Uno's application builder supplies the window; customize it through `ConfigureWindow` when needed. Use regions for shell content. Despite its package suffix, this adapter is for Uno and is not the native Windows App SDK adapter.
+
+[Uno getting started](uno/index.md)
+
+</TabItem>
+<TabItem value="maui" label=".NET MAUI">
+
+Use `Prism.DryIoc.Maui` and configure Prism in the MAUI application builder. Use page navigation for the page stack, regions for content inside a page, or both when they serve different purposes.
+
+[MAUI app builder](maui/appbuilder.md)
+
+</TabItem>
+<TabItem value="avalonia" label="Avalonia">
+
+Use `Prism.DryIoc.Avalonia` in an Avalonia application. The shared desktop pattern applies: register platform-specific views at startup and use regions for shell content. Use Avalonia controls and XAML, not WPF controls or the WPF Prism package.
+
+[Avalonia package and source](https://github.com/PrismLibrary/Prism#avalonia)
+
+</TabItem>
+<TabItem value="winui" label="WinUI">
+
+Use `Prism.DryIoc.WinUI` for a native WinUI 3 app that uses DryIoc. `Prism.WinUI` provides the platform integration for .NET 10 Windows App SDK apps.
+
+Startup follows the desktop pattern: `CreateShell` supplies the XAML shell, `CreateWindow` can supply a native window, and `ConfigureWindow` customizes it. Prism initializes the shell's regions and modules before `OnInitialized`. Dialogs use the app window content's `XamlRoot`. There is no Uno hosted builder or `ILoadableShell` requirement.
+
+[WinUI source and examples](https://github.com/PrismLibrary/Prism/blob/c241491e41990c127061f80fe88800b341ee11ed/src/WinUI/README.md)
+
+</TabItem>
+</Tabs>
+
+Continue with the shared [navigation guide](../navigation/index.md).
